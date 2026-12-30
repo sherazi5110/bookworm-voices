@@ -2,7 +2,7 @@
 
 The voices that the [Bookworm](https://github.com/sherazi5110/bookworm) app downloads when you ask for them in Settings, Narrator. They run on the device, with [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx).
 
-The files are in the [release](https://github.com/sherazi5110/bookworm-voices/releases/tag/v1). They are unchanged copies of what their makers published; `SHA256SUMS` lists the checksum of each.
+The files are in [`v1`](v1). GitHub takes no file over 100 MB, so `heart-model.onnx` is cut into pieces of 90 MB: put one after the other they are the whole file again. They are unchanged copies of what their makers published; `SHA256SUMS` lists the checksum of each.
 
 | Files | Voices | Made by | Licence |
 |---|---|---|---|
